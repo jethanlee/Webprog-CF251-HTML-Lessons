@@ -1,11 +1,13 @@
+
+/* Main page */
 * {
     box-sizing: border-box;
 }
 
 body {
     font-family: Arial, sans-serif;
-    background-color: #eef4f8;
-    color: #222;
+    background-color: #eaf2f8;
+    color: #263445;
     margin: 0;
     padding: 25px;
 }
@@ -14,26 +16,30 @@ body {
     max-width: 900px;
     margin: auto;
     padding: 25px;
-    background-color: white;
-    border: 1px solid #ccdce6;
-    border-radius: 6px;
+    background-color: #ffffff;
+    border: 1px solid #c5d9e8;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(35, 65, 90, 0.08);
 }
 
+/* Main heading */
 h1 {
-    color: #345c7c;
+    color: white;
     margin: 0 0 25px;
-    padding: 12px 15px;
-    background-color: #e8f2f8;
-    border-left: 5px solid #4679a3;
+    padding: 15px;
+    background: linear-gradient(120deg, #244b74, #278b9b);
+    border-left: 6px solid #f4a261;
+    border-radius: 5px;
     font-size: 28px;
 }
 
 h2 {
-    color: #345c7c;
+    color: #28577d;
     font-size: 22px;
     margin-top: 0;
 }
 
+/* Profile layout */
 .profile-layout {
     display: grid;
     grid-template-columns: 1fr 1.5fr;
@@ -42,16 +48,17 @@ h2 {
     align-items: start;
 }
 
+/* About section */
 .about {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 20px;
     min-width: 0;
-    background-color: #dceef5;
+    background: linear-gradient(145deg, #cbd4d5, #dce6fa);
     padding: 25px 20px;
-    border: 1px solid #bfd8e5;
-    border-radius: 6px;
+    border: 1px solid #b5d9df;
+    border-radius: 10px;
     text-align: center;
 }
 
@@ -60,8 +67,9 @@ h2 {
     height: 160px;
     max-width: 100%;
     object-fit: cover;
-    border: 4px solid white;
+    border: 5px solid white;
     border-radius: 50%;
+    box-shadow: 0 4px 12px rgba(35, 75, 100, 0.2);
 }
 
 p {
@@ -69,9 +77,11 @@ p {
 }
 
 span {
-    color: #286c9c;
+    color: #d47735;
+    font-weight: bold;
 }
 
+/* Profile cards */
 .profile-grid {
     display: grid;
     gap: 20px;
@@ -81,13 +91,21 @@ span {
 .card {
     min-width: 0;
     padding: 20px;
-    border: 1px solid #ccdce6;
-    border-radius: 6px;
+    background-color: #f5f9fc;
+    border: 1px solid #cbdde9;
+    border-top: 4px solid #3195a2;
+    border-radius: 8px;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(35, 75, 100, 0.12);
 }
 
 .card h2 {
     padding-bottom: 10px;
-    border-bottom: 1px solid #ccdce6;
+    border-bottom: 2px solid #d7e8ef;
 }
 
 ul {
@@ -96,6 +114,11 @@ ul {
     line-height: 1.8;
 }
 
+li::marker {
+    color: #e58a45;
+}
+
+/* Information table */
 table {
     width: 100%;
     border-collapse: collapse;
@@ -104,33 +127,46 @@ table {
 
 th,
 td {
-    border: 1px solid #a8bfce;
+    border: 1px solid #c5d9e8;
     padding: 10px;
     text-align: left;
 }
 
 th {
-    background-color: #dceef5;
+    background-color: #d8edf0;
+    color: #24566c;
 }
 
+tr:nth-child(even) {
+    background-color: #edf5fa;
+}
+
+tr:hover {
+    background-color: #e1f1f3;
+}
+
+/* GitHub button */
 a {
     display: inline-block;
-    background-color: #4679a3;
+    background-color: #28577d;
     color: white;
-    padding: 10px 16px;
+    padding: 11px 18px;
     text-decoration: none;
-    border-radius: 4px;
+    border-radius: 5px;
+    transition: 0.3s ease;
 }
 
 a:hover {
-    background-color: #345c7c;
+    background-color: #278b9b;
+    transform: translateY(-2px);
 }
 
 a:focus-visible {
-    outline: 2px solid #345c7c;
+    outline: 2px solid #e58a45;
     outline-offset: 3px;
 }
 
+/* Responsive layout */
 @media (max-width: 650px) {
     body {
         padding: 15px;
